@@ -1,0 +1,12 @@
+# macOS Finder & System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Excel Temporary & Lock Files
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+~$*.xls
+*.tmp
